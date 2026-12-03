@@ -1,6 +1,6 @@
 # Términos de uso de Jible (versión preliminar)
 
-Última actualización: 02 DCIEMBRE 2026. Contacto: generalsuppdating@gmail.com
+Última actualización: 02 DICIEMBRE 2026. Contacto: generalsuppdating@gmail.com
 
 1. **Quién puede usar Jible:** solo personas de 18 años o más, que den información verdadera y verifiquen su identidad con una selfie.
 2. **Tu cuenta:** eres responsable de tu cuenta y tu contraseña. Una cuenta por persona.
